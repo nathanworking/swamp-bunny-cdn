@@ -1,6 +1,6 @@
 manifestVersion: 1
 name: "@goodcraft/bunny"
-version: "2026.06.24.1"
+version: "2026.06.24.2"
 description: "bunny.net automation — idempotently provision CDN pull zones (global geo-zones, AutoSSL, force-HTTPS), add custom hostnames and load free Let's Encrypt certificates, create storage zones, Stream libraries and DNS zones; generated secrets (storage passwords, Stream API keys) auto-vault to 1Password. Pairs with @goodcraft/vercel to point custom domains at a pull zone."
 repository: "https://github.com/nathanworking/swamp-bunny-cdn"
 paths:

@@ -201,7 +201,7 @@ async function bunnyListAll(
 /** bunny.net account model. */
 export const model = {
   type: "@goodcraft/bunny",
-  version: "2026.06.24.1",
+  version: "2026.06.24.2",
   globalArguments: GlobalArgsSchema,
   resources: {
     "pullZones": {
